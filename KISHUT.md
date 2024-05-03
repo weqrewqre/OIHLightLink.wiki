@@ -1,3 +1,5 @@
+# **Contact us:NessaSkeeters34@hotmail.com**
+
 Welcome to "KISHUT"! This remote LED lighting control application allows you to easily manage your LED lights, adding more convenience and comfort to your life.
 Main functions:
 Bluetooth connection: With Bluetooth technology, you can easily connect your phone to LED lights for remote control.
